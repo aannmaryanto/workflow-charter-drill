@@ -1,6 +1,21 @@
-# This is the CODEOWNERS file.
-# It defines who is responsible for different parts of the codebase.
+# CODEOWNERS
+
+# This file defines who must review changes to important areas of the repository.
+
+# All repository changes require baseline DevOps/infrastructure review
+
+# because repository-wide changes can affect builds, deployment, and engineering workflow.
 
 * @kalviumcommunity/devops-instructors
+
+# Payment logic requires fintech ownership because changes can affect
+
+# financial calculations, payment behavior, and transaction correctness.
+
 /src/payments.js @kalviumcommunity/fintech-team
+
+# Authentication logic requires security ownership because changes can affect
+
+# identity, access control, authentication, and application security.
+
 /src/auth.js @kalviumcommunity/security-team
